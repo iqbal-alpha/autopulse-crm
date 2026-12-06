@@ -1077,6 +1077,25 @@
   gap: 12px;
 }
 
+.footer-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.footer-credit {
+  font-size: 0.65rem;
+  color: var(--text-muted);
+  opacity: 0.32;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.footer-credit:hover {
+  opacity: 0.7;
+}
+
 .toast-region {
   position: fixed;
   right: 24px;

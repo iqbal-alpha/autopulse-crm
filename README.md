@@ -134,3 +134,5 @@ All 18 unit tests validate:
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
+
+<p align="right"><sub><sub><a href="https://alfa-studio.web.id">alfa-studio.web.id</a></sub></sub></p>
